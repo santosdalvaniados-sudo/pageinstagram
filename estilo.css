@@ -1,0 +1,69 @@
+body {
+    width: 480px;
+    margin: 0 auto;
+    background-color: #808080;
+}
+
+.perfil{
+    background-color: #160134;
+    color: #ffffff;
+    font-family: sans-serif;
+    text-align: center;
+}
+.perfil img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    border: 3px solid #c3c303;
+    margin-top: 30px;
+}
+ 
+.habilidades{
+    background-color: #e1dcd6;
+    color: #160134;
+    margin-top: -18px;
+    padding-top: 1px;
+
+}
+
+.habilidades h1{
+    text-align: center;
+    font-family: 'lucida sans';
+    font-size: 22pt;
+    text-shadow: 2px 2px 4px #808080;
+}
+
+.habilidades p{
+    border: 2px solid #160134;
+    padding: 10px;
+    font-family: arial;
+    font-size: 14pt;
+}
+
+.habilidades p:hover{
+    background-color: #d1bdef;
+    font-weight: bolder;
+}
+
+.rodape{
+    background-color: #160134;
+    color: #e1dcd6;
+    text-align: center;
+    font-family: 'segoe UI';
+    font-weight: lighter;
+    padding-bottom: 25px;
+    margin-top: -15px;
+}
+.rsociais a{
+    text-decoration: nome;
+    color: #d1bdef;
+    font-family: 'Segoe UI';
+
+}
+.rsociais a:hover{
+    font-weight: bolder;
+}
+
+.rsocial im{
+    width: 30px;
+}
